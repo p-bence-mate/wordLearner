@@ -20,4 +20,4 @@ bescheiden	szerény
 unterwürfig	alárendelt
 berufstätig	foglalkoztatott, dolgozó
 in großer Näche und Vertrautheit	nagy közelségben és bizalomban
-Wohnort	lakóhely
+r Wohnort	lakóhely
